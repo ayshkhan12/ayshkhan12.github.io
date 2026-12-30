@@ -38,6 +38,16 @@ window.SITE = {
   ],
   "now": [
     {
+      "pid": "0007",
+      "proc": "newby-leisure",
+      "label": "Digital Intern at Newby Leisure",
+      "status": "internship",
+      "state": "R",
+      "progress": 0.5,
+      "project": "newby",
+      "text": "I’m helping a small team in Grimsby move from paper and scattered spreadsheets to simple digital tools: a linked Excel workbook, an Outlook macro that files order emails, and Python apps for quotes and data entry."
+    },
+    {
       "pid": "0001",
       "proc": "conscious-agent",
       "label": "Conscious Instinct Agent",
@@ -97,6 +107,44 @@ window.SITE = {
     }
   ],
   "projects": [
+    {
+      "id": "newby",
+      "code": "EXP-15",
+      "title": "Digital tools at Newby Leisure",
+      "year": "2026, ongoing",
+      "status": "ongoing",
+      "cats": [
+        "web",
+        "data"
+      ],
+      "summary": "As a Digital Intern, I build small internal tools that replace paper, retyping and manual filing for a small team.",
+      "metric": {
+        "value": "Internship",
+        "label": "Digital Intern, since November 2026"
+      },
+      "tags": [
+        "Python",
+        "Flask",
+        "Excel",
+        "VBA",
+        "Microsoft 365"
+      ],
+      "problem": "Everyday jobs relied on separate spreadsheets, paper and email, which meant time spent searching, copying and retyping.",
+      "built": [
+        "One <b>linked Excel workbook</b> that brings separate spreadsheets together, with checks against the original data and a live dashboard for handing work over.",
+        "An <b>Outlook macro in VBA</b> that saves order documents from incoming emails into the right shared folder and numbers them.",
+        "A <b>Python script</b> that pulls measurements and quantities out of old spreadsheets into one standard template.",
+        "A <b>Flask web app</b> that creates branded PDF quotes from a product catalogue.",
+        "A <b>prototype</b> that turns photos of handwritten instructions into formatted spreadsheets."
+      ],
+      "results": [
+        "The script removes the retyping, and the quote app replaces a manual design process.",
+        "The dashboard is used to manage handover across the team."
+      ],
+      "learned": "Tools get used when they fit how people already work. I match the templates and folders the team knows, and write plain instructions so nobody needs me there to use them.",
+      "links": [],
+      "privateNote": "Internal company work, so the code, data and screenshots stay private."
+    },
     {
       "id": "conscious",
       "code": "EXP-01",
@@ -595,6 +643,20 @@ window.SITE = {
   },
   "experience": [
     {
+      "role": "Digital Intern",
+      "org": "Newby Leisure",
+      "place": "Grimsby",
+      "dates": "Nov 2026 to present",
+      "type": "Internship",
+      "points": [
+        "Help a small team move from paper and scattered spreadsheets to simple digital tools.",
+        "Brought separate spreadsheets together into one linked Excel workbook, with data checks and a live dashboard for handover.",
+        "Built an Outlook macro in VBA that files order documents from incoming emails, and Python tools that create PDF quotes and remove manual data entry.",
+        "Support colleagues with Microsoft 365, SharePoint and OneDrive, and write clear instructions anyone can follow.",
+        "See <a href=\"project.html?p=newby\">what I built</a>."
+      ]
+    },
+    {
       "role": "Retail Assistant",
       "org": "SPAR, Hull University Students’ Union",
       "place": "Hull",
@@ -680,7 +742,8 @@ window.SITE = {
         "TypeScript",
         "JavaScript",
         "SQL",
-        "HTML and CSS"
+        "HTML and CSS",
+        "VBA"
       ]
     },
     {
@@ -691,6 +754,7 @@ window.SITE = {
         "Blazor",
         "React Native (Expo)",
         "Node.js and Express",
+        "Flask",
         "REST APIs"
       ]
     },
@@ -717,7 +781,8 @@ window.SITE = {
       "name": "IT and tools",
       "items": [
         "Windows and macOS support",
-        "Microsoft 365",
+        "Microsoft 365, SharePoint and OneDrive",
+        "Excel automation",
         "Networking (TCP/IP)",
         "Git and GitHub",
         "Agile (Scrum, Kanban)",
