@@ -38,78 +38,29 @@ window.SITE = {
   ],
   "now": [
     {
-      "pid": "0007",
-      "proc": "newby-leisure",
-      "label": "Digital Intern at Newby Leisure",
-      "status": "internship",
-      "state": "R",
-      "progress": 0.5,
+      "label": "Digital Intern, Newby Leisure",
       "project": "newby",
-      "text": "I’m helping a small team in Grimsby move from paper and scattered spreadsheets to simple digital tools: a linked Excel workbook, an Outlook macro that files order emails, and Python apps for quotes and data entry."
+      "stage": 2
     },
     {
-      "pid": "0001",
-      "proc": "conscious-agent",
-      "label": "Conscious Instinct Agent",
-      "status": "training v9",
-      "state": "R",
-      "progress": 0.78,
-      "project": "conscious",
-      "text": "My biggest ongoing build. The V7 brain is exported to a single ONNX graph and runs live inside a Unity world. V8 taught it that hiding works (predators lose interest if it shelters long enough), and V9 is polishing its behaviour. Next: routing around danger on the way to food, and multi step imagination."
-    },
-    {
-      "pid": "0002",
-      "proc": "coop-website",
-      "label": "Website for a local courier cooperative",
-      "status": "prototype",
-      "state": "R",
-      "progress": 0.62,
-      "project": "coop",
-      "text": "A site for a worker owned bike repair and cargo bike courier cooperative here in Hull, a business with no web presence yet. It has repair booking with a live estimate, a courier quote tool and clear prices, all styled from their own business card. It is my first client project and the first step towards offering web and IT services to local businesses."
-    },
-    {
-      "pid": "0003",
-      "proc": "human-agent-world",
-      "label": "Human Agent World (Unity 3D)",
-      "status": "training",
-      "state": "R",
-      "progress": 0.45,
-      "project": "human-world",
-      "text": "Taking the instinct ideas out of grid worlds and into 3D physics: 16 agents learning to forage in parallel with PPO, curiosity and a curriculum that gets harder as they improve."
-    },
-    {
-      "pid": "0004",
-      "proc": "halal-finder",
-      "label": "Halal Finder mobile app",
-      "status": "v1 running",
-      "state": "R",
-      "progress": 0.55,
+      "label": "Halal Finder",
       "project": "halal",
-      "text": "Rebuilding my Halal Finder website as a cross platform mobile app: React Native with Expo, a new Express + SQLite API, live certificate checks and a barcode scanner for packaged food. The first version runs on phones and the web."
+      "stage": 1
     },
     {
-      "pid": "0005",
-      "proc": "m365-upskill",
-      "label": "Microsoft 365, Intune & Entra ID",
-      "status": "learning",
-      "state": "S",
-      "progress": 0.3,
-      "text": "Growing the IT side of my skill set: Microsoft 365 administration, Intune device management and Entra ID identity, plus Power Apps, Power Automate and SharePoint for the kind of small internal tools I like building."
+      "label": "Conscious Instinct Agent",
+      "project": "conscious",
+      "stage": 1
     },
     {
-      "pid": "0006",
-      "proc": "open-to-work",
-      "label": "Looking for my next role",
-      "status": "listening",
-      "state": "L",
-      "progress": 1,
-      "text": "Open to IT support, junior developer and AI/ML roles, and to freelance websites for local businesses. If you have something in mind, say hello."
+      "label": "Courier cooperative website",
+      "project": "coop",
+      "stage": 0
     }
   ],
   "projects": [
     {
       "id": "newby",
-      "code": "EXP-15",
       "title": "Digital tools at Newby Leisure",
       "year": "2026, ongoing",
       "status": "ongoing",
@@ -118,10 +69,6 @@ window.SITE = {
         "data"
       ],
       "summary": "As a Digital Intern, I build small internal tools that replace paper, retyping and manual filing for a small team.",
-      "metric": {
-        "value": "Internship",
-        "label": "Digital Intern, since November 2026"
-      },
       "tags": [
         "Python",
         "Flask",
@@ -143,24 +90,23 @@ window.SITE = {
       ],
       "learned": "Tools get used when they fit how people already work. I match the templates and folders the team knows, and write plain instructions so nobody needs me there to use them.",
       "links": [],
-      "privateNote": "Internal company work, so the code, data and screenshots stay private."
+      "privateNote": "Internal company work, so the code, data and screenshots stay private.",
+      "line": "Swapping paper and retyping for simple tools.",
+      "brief": {
+        "problem": "Everyday jobs relied on separate spreadsheets, paper and email.",
+        "built": "A linked workbook, an Outlook macro and small Python apps.",
+        "result": "Less retyping, and one dashboard for handing work over."
+      }
     },
     {
       "id": "conscious",
-      "code": "EXP-01",
       "title": "Conscious Instinct Agent",
       "year": "2026, ongoing",
       "status": "ongoing",
       "cats": [
         "ai"
       ],
-      "featured": true,
-      "visual": "bars",
       "summary": "A deep RL agent whose behaviour comes from competing instincts (hunger, fear, curiosity and fatigue), tied together by a “global workspace” inspired by theories of consciousness.",
-      "metric": {
-        "value": "+249",
-        "label": "avg. reward (V6) · best episode +401 with 0 hits"
-      },
       "tags": [
         "Python",
         "PyTorch",
@@ -186,24 +132,23 @@ window.SITE = {
       "learned": "Failures taught me the most. V3’s LSTM Q networks hit a backprop through time bottleneck and crashed to −4,500, and V4 had a checkpoint bug. Since then I use feed forward Q nets, save memory with every checkpoint, and pick checkpoints by evaluation score, not training average.",
       "links": [],
       "privateNote": "Code is private for now, but I’m happy to demo it live.",
-      "widget": "conscious"
+      "widget": "conscious",
+      "line": "An AI creature run by hunger, fear and curiosity.",
+      "brief": {
+        "problem": "One goal isn’t enough to make an agent behave like an animal.",
+        "built": "Four instincts that compete for attention, plus memory and a world model.",
+        "result": "Version 6 scored 249, up from 181. The V7 brain runs live in Unity."
+      }
     },
     {
       "id": "coop",
-      "code": "EXP-02",
       "title": "Courier cooperative website",
       "year": "2026",
       "status": "in progress",
       "cats": [
         "web"
       ],
-      "featured": true,
-      "visual": "browser",
       "summary": "A website for a worker owned bike repair and cargo bike courier cooperative in Hull, with repair booking and a live estimate, a courier quote tool and clear pricing.",
-      "metric": {
-        "value": "Client",
-        "label": "my first project for a local business"
-      },
       "tags": [
         "HTML",
         "CSS",
@@ -223,24 +168,23 @@ window.SITE = {
       "learned": "Designing for a real business means designing for its customers first: phones, clear prices and as few steps as possible.",
       "links": [],
       "privateNote": "Client preview available on request.",
-      "widget": "coop"
+      "widget": "coop",
+      "line": "Bike repairs and deliveries, bookable online.",
+      "brief": {
+        "problem": "A good local business with no website.",
+        "built": "One page with repair booking, delivery quotes and prices.",
+        "result": "A prototype is ready to show the owners."
+      }
     },
     {
       "id": "adam",
-      "code": "EXP-03",
-      "title": "Project Adam: layered instincts",
+      "title": "Project Adam",
       "year": "2025/26",
       "status": "shipped",
       "cats": [
         "ai"
       ],
-      "featured": true,
-      "visual": "grid",
       "summary": "My BSc honours project. I trained three instinct agents (hunger, exploration, survival) with tabular Q learning in custom Gymnasium worlds, then combined them into one multi instinct agent.",
-      "metric": {
-        "value": "11×",
-        "label": "smaller state space with relative encoding"
-      },
       "tags": [
         "Python",
         "Gymnasium",
@@ -262,16 +206,25 @@ window.SITE = {
       "learned": "Good training numbers can lie. My hunger agent looked great on paper while behaving badly because of a hidden reward bug. I found it by testing one assumption at a time, and now I always watch the agent, not just the curve.",
       "links": [
         {
+          "label": "Try it in the Lab",
+          "url": "lab.html#qlab"
+        },
+        {
           "label": "GitHub",
           "url": "https://github.com/ayshkhan12/Project-Adam"
         }
       ],
-      "widget": "adam"
+      "widget": "adam",
+      "line": "Making an agent’s world 11 times simpler to learn.",
+      "brief": {
+        "problem": "Does an agent behave better with several instincts than with one goal?",
+        "built": "Hunger, exploration and survival agents, then one that combines all three.",
+        "result": "Only the combined agent met the full survival goal."
+      }
     },
     {
       "id": "secure-api",
-      "code": "EXP-04",
-      "title": "Secure REST API & applied cryptography",
+      "title": "Secure REST API",
       "year": "2026",
       "status": "shipped",
       "cats": [
@@ -279,10 +232,6 @@ window.SITE = {
         "web"
       ],
       "summary": "An ASP.NET Core Web API with custom authentication, API keys, role based access and real cryptography: RSA 2048 key exchange, hybrid RSA + AES encryption and digital signatures.",
-      "metric": {
-        "value": "RSA 2048",
-        "label": "hybrid RSA + AES · signed messages"
-      },
       "tags": [
         "C#",
         ".NET 8",
@@ -307,12 +256,17 @@ window.SITE = {
           "url": "https://github.com/ayshkhan12/DistSysACW"
         }
       ],
-      "widget": "crypto"
+      "widget": "crypto",
+      "line": "Messages only the right person can read.",
+      "brief": {
+        "problem": "A service has to know who is asking, and prove who is answering.",
+        "built": "API keys, user roles, RSA and AES encryption, and digital signatures.",
+        "result": "A working client and server that use all of it."
+      }
     },
     {
       "id": "nlp",
-      "code": "EXP-05",
-      "title": "Can transformers detect fake news?",
+      "title": "Spotting fake news",
       "year": "2026",
       "status": "shipped",
       "cats": [
@@ -320,10 +274,6 @@ window.SITE = {
         "data"
       ],
       "summary": "I fine tuned DistilBERT against classic baselines on 12,836 political statements from the LIAR dataset, with an ablation to see what fine tuning really adds.",
-      "metric": {
-        "value": "0.618",
-        "label": "macro F1 · +58% over baseline"
-      },
       "tags": [
         "Python",
         "PyTorch",
@@ -347,22 +297,23 @@ window.SITE = {
           "url": "https://github.com/ayshkhan12/nlp-fake-news-classification"
         }
       ],
-      "widget": "nlp"
+      "widget": "nlp",
+      "line": "A small transformer against simple word counting.",
+      "brief": {
+        "problem": "Fact checkers can’t keep up with false claims.",
+        "built": "DistilBERT, fine tuned and tested on the LIAR dataset of 12,836 statements.",
+        "result": "A macro F1 of 0.62. Always guessing “false” gets 0.39."
+      }
     },
     {
       "id": "mnist",
-      "code": "EXP-06",
-      "title": "Triple MNIST: three digits at once",
+      "title": "Reading three digits at once",
       "year": "2025/26",
       "status": "shipped",
       "cats": [
         "ai"
       ],
       "summary": "Classifying 84×84 images of three handwritten digits (up to 1,000 possible labels) and pushing full sequence accuracy from 82.6% to 99.1%.",
-      "metric": {
-        "value": "99.1%",
-        "label": "full sequence test accuracy"
-      },
       "tags": [
         "Python",
         "PyTorch",
@@ -381,22 +332,23 @@ window.SITE = {
       "learned": "Structure beats size. Bigger, regularised networks made things worse. Reframing the problem around the three digits made everything better.",
       "links": [],
       "privateNote": "Report and notebook available on request.",
-      "widget": "mnist"
+      "widget": "mnist",
+      "line": "From 17 mistakes in 100 to just 1.",
+      "brief": {
+        "problem": "Three handwritten digits make up to 1,000 possible answers.",
+        "built": "Three models, each fitted more closely to how the digits are laid out.",
+        "result": "99.1% of sequences read correctly, up from 82.6%."
+      }
     },
     {
       "id": "codegen",
-      "code": "EXP-07",
-      "title": "Pseudocode → Python with CodeT5+",
+      "title": "Pseudocode to Python",
       "year": "2026",
       "status": "shipped",
       "cats": [
         "ai"
       ],
       "summary": "I evaluated a 220M parameter code model at turning plain English pseudocode into working Python, using prompt engineering, LoRA fine tuning and a live Gradio demo.",
-      "metric": {
-        "value": "100%",
-        "label": "syntax validity with explicit constraint prompts"
-      },
       "tags": [
         "Python",
         "Hugging Face",
@@ -418,11 +370,16 @@ window.SITE = {
       "learned": "With small models, prompts that remove ambiguity beat clever prompts. And fine tuning is only as good as the data behind it.",
       "links": [],
       "privateNote": "Notebook and demo available on request.",
-      "widget": "codegen"
+      "widget": "codegen",
+      "line": "Clear rules beat clever prompts.",
+      "brief": {
+        "problem": "Can a small AI model turn plain English steps into code?",
+        "built": "Five prompt styles and a fine tuned version, tested side by side.",
+        "result": "Clear rules made every answer valid Python. Correct answers stayed at 2 in 6."
+      }
     },
     {
       "id": "human-world",
-      "code": "EXP-08",
       "title": "Human Agent World",
       "year": "2026",
       "status": "ongoing",
@@ -430,10 +387,6 @@ window.SITE = {
         "ai"
       ],
       "summary": "A 3D Unity world where an agent with human like needs learns to forage purely by trial and error, with 16 copies training in parallel.",
-      "metric": {
-        "value": "16",
-        "label": "agents learning in parallel"
-      },
       "tags": [
         "Unity 6",
         "C#",
@@ -453,12 +406,17 @@ window.SITE = {
       ],
       "learned": "Environment design is half of RL. Curriculum and reward shaping shape the final behaviour more than any network tweak.",
       "links": [],
-      "privateNote": "Private while in development."
+      "privateNote": "Private while in development.",
+      "line": "16 agents learning to find food in 3D.",
+      "brief": {
+        "problem": "Grid worlds are simple. Robots live in 3D.",
+        "built": "A Unity world with food, walls, danger and 16 training arenas.",
+        "result": "Training is ongoing."
+      }
     },
     {
       "id": "campus-map",
-      "code": "EXP-09",
-      "title": "Interactive campus map",
+      "title": "Campus map",
       "year": "2025",
       "status": "shipped",
       "cats": [
@@ -493,11 +451,16 @@ window.SITE = {
           "label": "Map app",
           "url": "https://github.com/ayshkhan12/InteractiveMapApp"
         }
-      ]
+      ],
+      "line": "Helping new students find their way.",
+      "brief": {
+        "problem": "New students get lost on campus.",
+        "built": "Clickable floor plans, accounts and a personal schedule.",
+        "result": "A working prototype, built in a Scrum team."
+      }
     },
     {
       "id": "halal",
-      "code": "EXP-10",
       "title": "Halal Finder",
       "year": "2026",
       "status": "in progress",
@@ -505,10 +468,6 @@ window.SITE = {
         "web"
       ],
       "summary": "A cross platform mobile app for finding certified halal restaurants, butchers and grocers nearby, and checking whether a packaged product has a current halal certificate.",
-      "metric": {
-        "value": "3",
-        "label": "platforms from one codebase: iOS, Android and web"
-      },
       "tags": [
         "TypeScript",
         "React Native",
@@ -528,13 +487,22 @@ window.SITE = {
         "The first version runs on phones and the web. It started in March 2026 as a vanilla JS website, which I kept in the repo for reference."
       ],
       "learned": "Trust is the product. Showing who certified a place and when the certificate runs out matters more than any other feature. I also built it to WCAG 2.2 AA so everyone can use it.",
-      "links": [],
-      "privateNote": "Code available on request."
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayshkhan12/halal-finder"
+        }
+      ],
+      "line": "Find halal food, and check the certificate is valid.",
+      "brief": {
+        "problem": "It’s hard to tell which halal certificates are still valid.",
+        "built": "One app for iOS, Android and web, with a map and barcode scanner.",
+        "result": "The first version runs on phones and the web."
+      }
     },
     {
       "id": "lighthr",
-      "code": "EXP-11",
-      "title": "LightHR: fair & explainable analytics",
+      "title": "Fair HR analytics",
       "year": "2025",
       "status": "shipped",
       "cats": [
@@ -558,12 +526,17 @@ window.SITE = {
       ],
       "learned": "A model isn’t done when it’s accurate. It’s done when you can explain it and show it treats people fairly.",
       "links": [],
-      "privateNote": "Notebook available on request."
+      "privateNote": "Notebook available on request.",
+      "line": "Is the model fair, and can it explain itself?",
+      "brief": {
+        "problem": "A model can be accurate and still treat people unfairly.",
+        "built": "Employee groups and predictions, then explanations and fairness checks.",
+        "result": "Models that can be explained, and checked for bias."
+      }
     },
     {
       "id": "engagement",
-      "code": "EXP-12",
-      "title": "Engagement Monitoring System",
+      "title": "Engagement monitor",
       "year": "2024/25",
       "status": "shipped",
       "cats": [
@@ -590,12 +563,17 @@ window.SITE = {
           "url": "https://github.com/ayshkhan12/DDD_IP"
         }
       ],
-      "widget": "terminal"
+      "widget": "terminal",
+      "line": "One place to track student wellbeing.",
+      "brief": {
+        "problem": "Students, supervisors and tutors each need a different view.",
+        "built": "A C# app with a menu for each role and shared records.",
+        "result": "Students report progress and book meetings. Staff see how they are doing."
+      }
     },
     {
       "id": "netdb",
-      "code": "EXP-13",
-      "title": "Networked database system",
+      "title": "Networked database",
       "year": "2025",
       "status": "shipped",
       "cats": [
@@ -613,11 +591,16 @@ window.SITE = {
         "Relational schema design in MySQL.",
         "A C# client that talks to the database over the network."
       ],
-      "links": []
+      "links": [],
+      "line": "A C# app talking to a shared database.",
+      "brief": {
+        "problem": "Data has to be reachable from other computers.",
+        "built": "A MySQL database and a C# client that connects over the network.",
+        "result": "Built for my Databases and Networks module."
+      }
     },
     {
       "id": "rota",
-      "code": "EXP-14",
       "title": "Shift rota tool",
       "year": "2025/26",
       "status": "in use",
@@ -630,15 +613,21 @@ window.SITE = {
         "Internal tool"
       ],
       "learned": "The most useful software is often small and close to the people who use it.",
-      "links": []
+      "links": [],
+      "line": "Shift planning, partly automated.",
+      "brief": {
+        "problem": "Planning shifts by hand takes time.",
+        "built": "A small tool that helps automate the rota.",
+        "result": "Easier planning for the team."
+      }
     }
   ],
   "home": {
     "featured": [
-      "adam",
-      "secure-api",
-      "nlp",
-      "halal"
+      "conscious",
+      "halal",
+      "mnist",
+      "newby"
     ]
   },
   "experience": [
@@ -654,7 +643,9 @@ window.SITE = {
         "Built an Outlook macro in VBA that files order documents from incoming emails, and Python tools that create PDF quotes and remove manual data entry.",
         "Support colleagues with Microsoft 365, SharePoint and OneDrive, and write clear instructions anyone can follow.",
         "See <a href=\"project.html?p=newby\">what I built</a>."
-      ]
+      ],
+      "from": "2026-11",
+      "to": null
     },
     {
       "role": "Retail Assistant",
@@ -666,7 +657,9 @@ window.SITE = {
         "First point of contact for customers at tills and self checkout, sorting out payment and till issues calmly at peak times.",
         "Restocked shelves and managed stock rotation to store standards.",
         "Built a shift rota tool on my own initiative to help automate scheduling for colleagues."
-      ]
+      ],
+      "from": "2025-09",
+      "to": "2026-12"
     },
     {
       "role": "Team Member",
@@ -677,7 +670,9 @@ window.SITE = {
       "points": [
         "Employee of the Month, and offered a supervisor role.",
         "Helped customers build meals around taste, provenance and dietary needs in a fast paced kitchen."
-      ]
+      ],
+      "from": "2025-05",
+      "to": "2025-09"
     },
     {
       "role": "Team Lead, Employer’s Challenge",
@@ -686,7 +681,9 @@ window.SITE = {
       "dates": "Mar 2025 to Apr 2025",
       "points": [
         "Led a cross functional team researching barriers to cycling in Withernsea: ran meetings, delegated tasks and proposed community solutions."
-      ]
+      ],
+      "from": "2025-03",
+      "to": "2025-04"
     },
     {
       "role": "Server",
@@ -696,7 +693,9 @@ window.SITE = {
       "type": "Full time",
       "points": [
         "Customer service, inventory control and stock replenishment under strict food safety standards."
-      ]
+      ],
+      "from": "2024-01",
+      "to": "2024-08"
     },
     {
       "role": "Assistant Supervisor",
@@ -706,7 +705,9 @@ window.SITE = {
       "type": "Full time",
       "points": [
         "Guided guests through the menu and ran the al fresco grill section of a busy Mediterranean restaurant."
-      ]
+      ],
+      "from": "2023-11",
+      "to": "2023-12"
     },
     {
       "role": "English Tutor",
@@ -716,7 +717,10 @@ window.SITE = {
       "type": "Part time",
       "points": [
         "Taught primary and secondary pupils, including English enhancement courses for pupils with special educational needs, and wrote DSE intensive course materials."
-      ]
+      ],
+      "from": "2022-09",
+      "to": "2023-10",
+      "short": "Be With You Programme"
     }
   ],
   "education": [
@@ -724,13 +728,17 @@ window.SITE = {
       "school": "University of Hull",
       "award": "BSc (Hons) Computer Science, First Class Honours",
       "dates": "Sept 2024 to July 2026",
-      "note": "Databases and Networks, Artificial Intelligence, Machine Learning, Natural Language Processing, Design Develop Deploy, UX and UI."
+      "note": "Databases and Networks, Artificial Intelligence, Machine Learning, Natural Language Processing, Design Develop Deploy, UX and UI.",
+      "from": "2024-09",
+      "to": "2026-07"
     },
     {
       "school": "UOW College Hong Kong",
       "award": "Associate of Engineering",
       "dates": "Aug 2021 to July 2024",
-      "note": "Object Oriented Programming, Data Structures and Algorithms, Networking, Electronic Devices and Circuits. Class Programme Representative."
+      "note": "Object Oriented Programming, Data Structures and Algorithms, Networking, Electronic Devices and Circuits. Class Programme Representative.",
+      "from": "2021-08",
+      "to": "2024-07"
     }
   ],
   "skillGroups": [
@@ -791,15 +799,108 @@ window.SITE = {
     }
   ],
   "awards": [
-    "Hull Employability Award for STEM (May 2025)",
-    "Employer’s Challenge Team Lead (2025)",
-    "Venn Challenge winner, AI programming competition",
-    "President, South Asian Society (2025)"
+    "Employee of the Month, The Salad Project",
+    "Hull Employability Award for STEM",
+    "Venn Challenge winner, AI programming",
+    "Team Lead, Employer’s Challenge",
+    "President, South Asian Society"
   ],
   "languages": [
-    "English (IELTS 8.5)",
-    "Urdu (native)",
-    "French (intermediate)",
-    "Hindi and Punjabi (conversational)"
+    {
+      "name": "English",
+      "level": "IELTS 8.5"
+    },
+    {
+      "name": "Urdu",
+      "level": "Native"
+    },
+    {
+      "name": "French",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Hindi",
+      "level": "Conversational"
+    },
+    {
+      "name": "Punjabi",
+      "level": "Conversational"
+    }
+  ],
+  "stages": [
+    "Building",
+    "Working",
+    "In use"
+  ],
+  "skillMap": [
+    {
+      "name": "Python",
+      "projects": [
+        "newby",
+        "conscious",
+        "adam",
+        "nlp",
+        "mnist",
+        "codegen",
+        "human-world",
+        "lighthr"
+      ]
+    },
+    {
+      "name": "C# and .NET",
+      "projects": [
+        "secure-api",
+        "campus-map",
+        "engagement",
+        "netdb",
+        "conscious",
+        "human-world"
+      ]
+    },
+    {
+      "name": "Databases",
+      "projects": [
+        "secure-api",
+        "campus-map",
+        "halal",
+        "netdb"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "projects": [
+        "conscious",
+        "nlp",
+        "mnist"
+      ]
+    },
+    {
+      "name": "Reinforcement learning",
+      "projects": [
+        "conscious",
+        "adam",
+        "human-world"
+      ]
+    },
+    {
+      "name": "JavaScript and TypeScript",
+      "projects": [
+        "halal",
+        "coop"
+      ]
+    },
+    {
+      "name": "Unity",
+      "projects": [
+        "conscious",
+        "human-world"
+      ]
+    },
+    {
+      "name": "Excel and VBA",
+      "projects": [
+        "newby"
+      ]
+    }
   ]
 };

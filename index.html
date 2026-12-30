@@ -15,15 +15,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=3">
   <script>
     (function () {
       try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
       document.documentElement.classList.add('js');
     })();
   </script>
-  <script src="assets/data.js" defer></script>
-  <script src="assets/site.js" defer></script>
+  <script src="assets/data.js?v=3" defer></script>
+  <script src="assets/art.js?v=3" defer></script>
+  <script src="assets/site.js?v=3" defer></script>
 </head>
 <body data-page="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -53,55 +54,34 @@
 
   <main id="main">
     <section class="home-hero">
-      <div class="wrap">
-        <p class="status-pill"><i aria-hidden="true"></i>Open to graduate roles across the UK</p>
-        <h1 class="page-title">Muhammad Aysh Khan</h1>
-        <p class="role">Software and AI developer, currently a Digital Intern at Newby Leisure. First Class BSc Computer Science, University of Hull.</p>
-        <p class="page-lede">I build practical software for real people, like secure APIs, web apps and a mobile app for finding halal food, and I research AI agents that learn from instinct the way animals do.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary btn-lg" href="projects.html">See my projects</a>
-          <a class="btn btn-lg" href="contact.html">Get in touch</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-label="At a glance">
-      <div class="wrap">
-        <dl class="facts">
-          <div><dt>Degree</dt><dd>First<small>BSc (Hons) Computer Science</small></dd></div>
-          <div><dt>Projects</dt><dd><span id="projectCount">14</span><small>from APIs to deep RL</small></dd></div>
-          <div><dt>Languages spoken</dt><dd>5<small>English, Urdu, French, Hindi, Punjabi</small></dd></div>
-          <div><dt>Customer facing</dt><dd>3 yrs<small>in Hong Kong, London and Hull</small></dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="sec-row">
-          <div><h2 class="sec-title">Selected projects</h2><p class="sec-sub">Four projects that show the range: research, security, NLP and a real product.</p></div>
-          <a class="link-arrow" href="projects.html">All projects &rarr;</a>
-        </div>
-        <div class="cards two" id="featured"></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="sec-row"><div><h2 class="sec-title">What I&rsquo;m working on</h2><p class="sec-sub">Ongoing builds and what I&rsquo;m learning right now.</p></div></div>
-        <ul class="now-list" id="nowList"></ul>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="lab-teaser">
-          <div>
-            <h2>Try the Lab</h2>
-            <p>Meet Adam, a small creature driven by hunger, fear and curiosity, then teach a robot to find lunch with live Q learning. Both run in your browser.</p>
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="page-title">Muhammad<br>Aysh Khan</h1>
+          <p class="page-lede">I build useful software, and AI agents that learn from instinct.</p>
+          <p class="hero-note">First Class Computer Science graduate, open to roles across the UK.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="projects.html">See my projects</a>
+            <a class="btn btn-lg" href="contact.html">Get in touch</a>
           </div>
-          <a class="btn btn-primary" href="lab.html">Open the Lab</a>
         </div>
+        <figure class="adam-card">
+          <button class="adam" id="adam" type="button" aria-label="Feed Adam, a small creature driven by hunger, energy, fear and curiosity"></button>
+          <figcaption><span id="adamSay" aria-live="polite">Hi, I&rsquo;m Adam. Tap to feed me.</span> <a href="lab.html">See me live in the Lab</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-row"><h2 class="sec-title">Selected projects</h2><a class="link-arrow" href="projects.html">All <span id="projectCount">15</span> projects</a></div>
+        <div class="tiles two" id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-row"><h2 class="sec-title">Right now</h2></div>
+        <ul class="now-list" id="nowList"></ul>
       </div>
     </section>
   </main>

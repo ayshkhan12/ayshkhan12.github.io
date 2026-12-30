@@ -1,6 +1,7 @@
 /* ==========================================================
    Interactive demos shown on project pages.
-   Exposes window.Widgets.mount(project, element).
+   Exposes window.Widgets.mount(project, demoElement, chartsElement):
+   things to try go in the first, extra charts in the second.
    ========================================================== */
 (() => {
   'use strict';
@@ -47,8 +48,8 @@
       ['4 instinct Q nets', 'dueling DQNs', 'Hunger, survival, exploration and energy each have their own dueling DQN, all reading the same broadcast.'],
       ['Arbitration', '→ action', 'Maslow style urgency weights decide which instinct drives the action, with a crisis override when danger is close. Output: move N, S, E, W or rest.'],
     ];
-    const w = el(`<div class="widget"><div class="widget-title"><span>Architecture · <b>tap a block</b></span></div>
-      <div class="arch">${nodes.map((n, i) => `${i ? '<span class="arch-arrow" aria-hidden="true">→</span>' : ''}<button type="button" class="arch-node ${i === 4 ? 'is-on' : ''}" data-a="${i}"><b>${n[0]}</b><span>${n[1]}</span></button>`).join('')}</div>
+    const w = el(`<div class="widget"><div class="widget-title"><span>How it thinks · <b>tap a step</b></span></div>
+      <div class="arch">${nodes.map((n, i) => `${i ? '<span class="arch-arrow" aria-hidden="true">→</span>' : ''}<button type="button" class="arch-node ${i === 4 ? 'is-on' : ''}" data-a="${i}"><b>${n[0]}</b></button>`).join('')}</div>
       <p class="arch-desc" aria-live="polite">${nodes[4][2]}</p></div>`);
     const set = i => { $$('.arch-node', w).forEach(b => b.classList.toggle('is-on', +b.dataset.a === i)); $('.arch-desc', w).textContent = nodes[i][2]; };
     w.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) set(+b.dataset.a); });
@@ -203,13 +204,13 @@
     return w;
   }
 
-  function mountWidget(p, mount) {
-    if (!mount) return;
-    const add = n => mount.appendChild(n);
+  function mountWidget(p, demo, charts) {
+    if (!demo || !charts) return;
+    const add = n => demo.appendChild(n), chart = n => charts.appendChild(n);
     switch (p.widget) {
       case 'conscious':
         add(archWidget());
-        add(barChart('Results by version', [
+        chart(barChart('Results by version', [
           { label: 'V2', sub: 'baseline' }, { label: 'V3', sub: 'LSTM Q nets' }, { label: 'V4', sub: 'checkpoint bug' },
           { label: 'V5', sub: 'feed forward, 16× faster' }, { label: 'V6', sub: 'more food, tuned curiosity' }, { label: 'V7', sub: 'spatial food memory' },
         ], [
@@ -219,15 +220,14 @@
         ]));
         break;
       case 'adam': {
-        add(barChart('State space for the hunger agent', [
+        chart(barChart('State space for the hunger agent', [
           { label: 'Absolute encoding', sub: '(x, y) of everything' }, { label: 'Relative encoding', sub: 'directions to things' },
         ], [{ label: 'keys', vals: [4474, 392], lower: true, fmt: v => v.toLocaleString(), note: 'Describing the world relative to the agent (“food is up and left”) instead of absolute coordinates made the Q table <b>11× smaller</b>, so it could actually converge within the training budget.' }]));
-        add(el('<div class="widget"><div class="widget-title"><span>Want to see Q learning happen?</span></div><p class="chart-note" style="margin:0 0 12px">There is a live, editable Q learning lab on the Lab page.</p><a class="btn btn-sm btn-primary" href="lab.html#qlab">Open the Q Lab</a></div>'));
         break;
       }
       case 'crypto': add(cryptoWidget()); break;
       case 'nlp':
-        add(barChart('Test results on LIAR (binary)', [
+        chart(barChart('Test results on LIAR (binary)', [
           { label: 'Majority class', sub: 'always says “false”' }, { label: 'TF IDF + Naive Bayes' }, { label: 'TF IDF + Logistic Reg.' },
           { label: 'Frozen DistilBERT + LR', sub: 'ablation' }, { label: 'Fine tuned DistilBERT' },
         ], [
@@ -235,9 +235,9 @@
           { label: 'Accuracy', vals: [0.6415, 0.6438, 0.6594, 0.6087, 0.6493], max: 0.7, fmt: v => (v * 100).toFixed(1) + '%', note: 'The accuracy trap: always answering “false” scores <b>64.2%</b>, almost the same as DistilBERT. That’s why macro F1 was my main metric.' },
         ]));
         break;
-      case 'mnist': add(stepsWidget()); break;
+      case 'mnist': chart(stepsWidget()); break;
       case 'codegen':
-        add(barChart('CodeT5+ on 6 pseudocode tasks', [
+        chart(barChart('CodeT5+ on 6 pseudocode tasks', [
           { label: 'Baseline' }, { label: 'Explicit constraints' }, { label: 'Role prompting' }, { label: 'Few shot (1 example)' }, { label: 'Step by step' }, { label: 'LoRA fine tuned', sub: '24 examples, 21 s' },
         ], [
           { label: 'Syntax valid', vals: [66.7, 100, 66.7, 0, 50, null], max: 100, fmt: v => v.toFixed(0) + '%', note: 'Telling the model exactly what to avoid (Python 2 prints, prompt text in <code>input()</code>) fixed every syntax failure.' },

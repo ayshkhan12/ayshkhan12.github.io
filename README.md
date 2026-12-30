@@ -8,11 +8,11 @@ A static site with no build step and no framework: plain HTML, CSS and JavaScrip
 
 | Page | What it shows |
 | --- | --- |
-| `index.html` | Short introduction, key facts, four selected projects, current work |
-| `projects.html` | Every project as a card, with filters |
-| `project.html?p=<id>` | One page per project: problem, what I built, results, what I learned, and a live demo where there is one |
+| `index.html` | Short introduction, four selected projects, what I am working on now |
+| `projects.html` | Every project as a picture and one line, with filters |
+| `project.html?p=<id>` | One page per project: picture or live demo, problem, build and result, with the full story one tap away |
 | `lab.html` | Adam, the instinct driven creature, and the Q learning lab |
-| `about.html` | Story, experience, education, skills, awards and languages |
+| `about.html` | Career timeline chart, skills chart, languages and awards |
 | `contact.html` | Email, LinkedIn and GitHub |
 
 ## Files
@@ -21,6 +21,7 @@ A static site with no build step and no framework: plain HTML, CSS and JavaScrip
 assets/data.js      ALL CONTENT: projects, experience, education, skills
 assets/site.js      shared behaviour and the renderer for each page
 assets/site.css     all styles (light and dark theme)
+assets/art.js       the infographic for each project
 assets/widgets.js   live demos on project pages (charts, encryption, etc.)
 assets/sim.js       Adam simulation (Lab page)
 assets/qlab.js      Q learning lab (Lab page)

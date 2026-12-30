@@ -15,15 +15,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=3">
   <script>
     (function () {
       try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
       document.documentElement.classList.add('js');
     })();
   </script>
-  <script src="assets/data.js" defer></script>
-  <script src="assets/site.js" defer></script>
+  <script src="assets/data.js?v=3" defer></script>
+  <script src="assets/art.js?v=3" defer></script>
+  <script src="assets/site.js?v=3" defer></script>
 </head>
 <body data-page="projects">
   <a class="skip" href="#main">Skip to content</a>
@@ -54,12 +55,10 @@
   <main id="main">
     <div class="wrap">
       <header class="page-head">
-        <p class="eyebrow">Projects</p>
-        <h1 class="page-title">Things I&rsquo;ve built</h1>
-        <p class="page-lede">Each project has its own page: the problem, what I built, what happened and what I learned. Some include live demos.</p>
+        <h1 class="page-title">Projects</h1>
       </header>
       <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
-      <div class="cards" id="allProjects"></div>
+      <div class="tiles" id="allProjects"></div>
       <noscript><p>This page needs JavaScript to list projects. You can browse my code at <a href="https://github.com/ayshkhan12">github.com/ayshkhan12</a>.</p></noscript>
     </div>
   </main>
