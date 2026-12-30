@@ -660,11 +660,11 @@ window.SITE = {
       "role": "Retail Assistant",
       "org": "SPAR, Hull University Students’ Union",
       "place": "Hull",
-      "dates": "Sept 2025 to present",
+      "dates": "Sept 2025 to Dec 2026",
       "type": "Part time",
       "points": [
         "First point of contact for customers at tills and self checkout, sorting out payment and till issues calmly at peak times.",
-        "Restock shelves and manage stock rotation to store standards.",
+        "Restocked shelves and managed stock rotation to store standards.",
         "Built a shift rota tool on my own initiative to help automate scheduling for colleagues."
       ]
     },
